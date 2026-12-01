@@ -71,3 +71,8 @@ curl -s -X GET \
 # Log local pour suivi
 echo "$(date '+%Y-%m-%d %H:%M:%S') - Ticket créé : Règle=$RULE_ID, Desc=$RULE_DESC, IP=$SRC_IP, Gravité=$SEVERITY, Priorité=$PRIORITY" >> "$LOGFILE"
 ```
+
+Test du script
+```bash
+echo '{"parameters":{"alert":{"rule":{"id":"5710","description":"Tentative brute force SSH","level":10},"agent":{"id":"001","name":"srv-web"},"data":{"srcip":"172.16.0.50"},"full_log":"sshd failed login"}}}' | /var/ossec/active-response/bin/glpi_ticket.sh
+```

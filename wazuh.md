@@ -6,7 +6,7 @@
 # Script Active Response Wazuh → GLPI
 # Version améliorée avec logs et mapping gravité → priorité
 
-GLPI_URL="http://172.16.0.6/apirest.php"
+GLPI_URL="http://172.16.0.8/apirest.php"
 APP_TOKEN="IbQdjd32WUg5wAJrpQb7ZwnWdyVHLfITNriLrQHy"
 USER_TOKEN="wPNzhNzcwZNdabEJFBVzT4xkBg2BnWyZwQhlDWhv"
 
